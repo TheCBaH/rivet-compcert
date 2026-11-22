@@ -99,6 +99,6 @@ install: [
 # commit vendor/rivet pins, err_trace the one that Rivet pins.
 pin-depends: [
   ["err_trace.0.3.0" "git+https://github.com/TheCBaH/err_trace.git#v0.3.0"]
-  ["rivet.dev" "git+https://github.com/TheCBaH/rivet.git#e8214ae1354c7ef1ca5fe921990da274ca310145"]
-  ["rivet-native-exec.dev" "git+https://github.com/TheCBaH/rivet.git#e8214ae1354c7ef1ca5fe921990da274ca310145"]
+  ["rivet.dev" "git+https://github.com/TheCBaH/rivet.git#2c4688bcb3bb58694ad17dc98cd2ef0084971345"]
+  ["rivet-native-exec.dev" "git+https://github.com/TheCBaH/rivet.git#2c4688bcb3bb58694ad17dc98cd2ef0084971345"]
 ]
