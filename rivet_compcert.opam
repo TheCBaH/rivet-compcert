@@ -19,11 +19,20 @@ depends: [
   "ocaml" {>= "4.14.0"}
   "dune" {>= "3.15"}
   "menhir"
+  "err_trace" {>= "0.3.0"}
   "rivet"
+  "rivet-native-exec"
 ]
 build: [
   ["make" "opam-build"]
 ]
 install: [
   ["make" "opam-install" "PREFIX=%{prefix}%"]
+]
+# None of these are in opam-repository yet, and pin-depends is not transitive: Rivet is the
+# commit vendor/rivet pins, err_trace the one that Rivet pins.
+pin-depends: [
+  ["err_trace.0.3.0" "git+https://github.com/TheCBaH/err_trace.git#v0.3.0"]
+  ["rivet.dev" "git+https://github.com/TheCBaH/rivet.git#e8214ae1354c7ef1ca5fe921990da274ca310145"]
+  ["rivet-native-exec.dev" "git+https://github.com/TheCBaH/rivet.git#e8214ae1354c7ef1ca5fe921990da274ca310145"]
 ]
